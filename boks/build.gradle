@@ -1,0 +1,99 @@
+plugins {
+	id 'java'
+	id 'war'
+	id 'org.springframework.boot' version '2.7.8'
+	id 'io.spring.dependency-management' version '1.0.11.RELEASE'
+    id 'jacoco'
+}
+
+group = 'jp.co.benesse'
+version = '0.0.1-SNAPSHOT'
+
+java {
+	sourceCompatibility = '1.8'
+}
+
+configurations {
+	compileOnly {
+		extendsFrom annotationProcessor
+	}
+    //log4j2を利用するため、Spring BootデフォルトのLogbackを利用しないよう設定
+    all*.exclude module : 'spring-boot-starter-logging'
+}
+
+repositories {
+	mavenCentral()
+}
+
+dependencies {
+    implementation 'org.apache.commons:commons-lang3:3.12.0'
+    implementation 'commons-codec:commons-codec:1.15'
+	implementation 'org.apache.pdfbox:pdfbox:2.0.24'
+	implementation 'org.springframework.boot:spring-boot-starter-thymeleaf'
+	implementation 'org.springframework.boot:spring-boot-starter-web'
+	implementation 'org.springframework.boot:spring-boot-starter-log4j2'
+    implementation 'org.springframework.boot:spring-boot-starter-aop'
+    implementation 'org.springframework.boot:spring-boot-starter-validation'
+	implementation 'nz.net.ultraq.thymeleaf:thymeleaf-layout-dialect'
+	compileOnly 'org.projectlombok:lombok'
+	developmentOnly 'org.springframework.boot:spring-boot-devtools'
+	annotationProcessor 'org.projectlombok:lombok'
+	providedRuntime 'org.springframework.boot:spring-boot-starter-tomcat'
+    testImplementation 'org.springframework.boot:spring-boot-starter-test'
+    testImplementation 'org.junit.platform:junit-platform-launcher'
+    testImplementation 'com.h2database:h2'
+	implementation group: 'org.springframework.boot', name: 'spring-boot-starter-jdbc'
+	implementation group: 'com.microsoft.sqlserver', name: 'mssql-jdbc', version: '11.2.3.jre8'
+	implementation group: 'org.mybatis.scripting', name: 'mybatis-thymeleaf', version: '1.0.3'
+	implementation group: 'org.springframework.retry', name: 'spring-retry'
+	implementation group: 'org.apache.httpcomponents', name: 'httpclient', version: '4.5.13'
+    testImplementation 'com.microsoft.playwright:playwright:1.42.0'
+    testImplementation 'org.junit.jupiter:junit-jupiter-api:5.9.2'
+    testImplementation 'org.junit.jupiter:junit-jupiter-engine:5.9.2'
+    implementation 'com.microsoft.playwright:playwright:1.43.0'
+}
+
+tasks.named('test') {
+    useJUnitPlatform()
+}
+
+sourceSets {
+    test {
+        java {
+            srcDirs = ['src/test/java']
+        }
+        resources {
+            srcDirs = ['src/test/resources']
+        }
+    }
+}
+
+jacoco {
+    toolVersion = "0.8.10" // JaCoCoのバージョンを指定
+}
+
+tasks.jacocoTestReport {
+    dependsOn test // テスト実行後にカバレッジレポートを生成
+    reports {
+        xml.required = true
+        html.required = true
+    }
+}
+
+// クラスパスを出力するタスクを追加
+task printClasspath {
+    doLast {
+        configurations.runtimeClasspath.each { println it }
+    }
+}
+
+// スクリーンショット取得タスクを追加
+task takeScreenshot(type: JavaExec) {
+    main = 'jp.co.benesse.boks.PlayWrightScreenShot'
+    classpath = sourceSets.main.runtimeClasspath
+    if (project.hasProperty('url')) {
+        args = [project.property('url')]
+    } else {
+        args = ['http://localhost:8080/newBoks/top']
+    }
+}
