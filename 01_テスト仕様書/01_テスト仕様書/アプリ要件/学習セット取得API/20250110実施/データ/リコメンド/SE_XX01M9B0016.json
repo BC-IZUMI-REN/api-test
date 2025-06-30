@@ -1,0 +1,101 @@
+{
+  "series": [
+    {
+      "wrappingContentsId": 240016,
+      "priority": 1,
+      "contentsType": "series",
+      "startDisplayDate": "2024/04/01 00:00:00",
+      "courseCode": "k2",
+      "tagList": [
+        {
+          "tagCode": "E00",
+          "tagName": "英語"
+        }
+      ],
+      "seriesId": "SE_XX01M0B0016",
+      "seriesTitle": "助動詞",
+      "subjectTopFlag": true
+    },
+    {
+      "wrappingContentsId": 240008,
+      "priority": 1,
+      "contentsType": "series",
+      "startDisplayDate": "2024/04/01 00:00:00",
+      "courseCode": "k3",
+      "tagList": [
+        {
+          "tagCode": "E00",
+          "tagName": "英語"
+        }
+      ],
+      "seriesId": "SE_XX01M020008",
+      "seriesTitle": "式と証明",
+      "subjectTopFlag": true
+    },
+    {
+      "wrappingContentsId": 240009,
+      "priority": 1,
+      "contentsType": "series",
+      "startDisplayDate": "2025/04/01 00:00:00",
+      "courseCode": "k2",
+      "tagList": [
+        {
+          "tagCode": "E00",
+          "tagName": "英語"
+        }
+      ],
+      "seriesId": "SE_XX01M020009",
+      "seriesTitle": "複素数と方程式",
+      "subjectTopFlag": true
+    },
+    {
+      "wrappingContentsId": 240010,
+      "priority": 1,
+      "contentsType": "series",
+      "startDisplayDate": "2024/04/01 00:00:00",
+      "endDisplayDate": "2024/04/30 0:00:00",
+      "courseCode": "k2",
+      "tagList": [
+        {
+          "tagCode": "E00",
+          "tagName": "英語"
+        }
+      ],
+      "seriesId": "SE_XX01M020010",
+      "seriesTitle": "図形と方程式",
+      "subjectTopFlag": true
+    },
+    {
+      "wrappingContentsId": 140005,
+      "priority": 1,
+      "contentsType": "series",
+      "startDisplayDate": "2024/04/01 00:00:00",
+      "courseCode": "k2",
+      "tagList": [
+        {
+          "tagCode": "E00",
+          "tagName": "英語"
+        }
+      ],
+      "seriesId": "SE_XX01E000005",
+      "seriesTitle": "順同士（不定詞・動名詞・分詞）",
+      "subjectTopFlag": true
+    },
+    {
+      "wrappingContentsId": 140006,
+      "priority": 1,
+      "contentsType": "series",
+      "startDisplayDate": "2024/04/01 00:00:00",
+      "courseCode": "k2",
+      "tagList": [
+        {
+          "tagCode": "E00",
+          "tagName": "英語"
+        }
+      ],
+      "seriesId": "SE_XX01E000006",
+      "seriesTitle": "関係詞",
+      "subjectTopFlag": true
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "keyQuestions": [
+    {
+      "wrappingContentsId": 230137,
+      "priority": 3,
+      "contentsType": "key_question",
+      "startDisplayDate": "2024/04/01 00:00:00",
+      "endDisplayDate": "2025/04/01 00:00:00",
+      "courseCode": "k2",
+      "tagList": [
+        {
+          "tagCode": "E00",
+          "tagName": "英語"
+        }
+      ],
+      "keyQuestionId": "COT03_XX01E000001",
+      "keyQuestionTitle": "テスト１",
+      "keyQuestionDetail": "テスト詳細１",
+      "exerciseId": "EX03_XX01E000020",
+      "selfTalkId": "SE_XX01E000020",
+      "hasRecommendContents": true,
+      "keyQuestionThumbnailFileName": "COT03_XX01E000020_s.png",
+      "keyQuestionThumbnailFileVersion": "1.0"
+    },
+    {
+        "wrappingContentsId": 230138,
+        "priority": 2,
+        "contentsType": "key_question",
+        "startDisplayDate": "2024/04/01 00:00:00",
+        "endDisplayDate": "2025/04/01 00:00:00",
+        "courseCode": "k2",
+        "tagList": [
+          {
+            "tagCode": "E00",
+            "tagName": "英語"
+          }
+        ],
+        "keyQuestionId": "COT03_XX01E000001",
+        "keyQuestionTitle": "テスト２",
+        "keyQuestionDetail": "テスト詳細２",
+        "exerciseId": "EX03_XX01E000020",
+        "selfTalkId": "SE_XX01E000020",
+        "hasRecommendContents": true,
+        "keyQuestionThumbnailFileName": "COT03_XX01E000020_s.png",
+        "keyQuestionThumbnailFileVersion": "1.0"
+      },
+      {
+        "wrappingContentsId": 230139,
+        "priority": 1,
+        "contentsType": "key_question",
+        "startDisplayDate": "2024/04/01 00:00:00",
+        "endDisplayDate": "2025/04/01 00:00:00",
+        "courseCode": "k2",
+        "tagList": [
+          {
+            "tagCode": "E00",
+            "tagName": "英語"
+          }
+        ],
+        "keyQuestionId": "COT03_XX01E000001",
+        "keyQuestionTitle": "テスト３",
+        "keyQuestionDetail": "テスト詳細３",
+        "exerciseId": "EX03_XX01E000020",
+        "selfTalkId": "SE_XX01E000020",
+        "hasRecommendContents": true,
+        "keyQuestionThumbnailFileName": "COT03_XX01E000020_s.png",
+        "keyQuestionThumbnailFileVersion": "1.0"
+      }
+  ]
+}

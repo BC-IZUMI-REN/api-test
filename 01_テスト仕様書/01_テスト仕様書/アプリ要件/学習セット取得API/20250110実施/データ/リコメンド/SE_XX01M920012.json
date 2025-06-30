@@ -1,0 +1,20 @@
+{
+  "series": [
+    {
+      "wrappingContentsId": 240012,
+      "priority": 1,
+      "contentsType": "series",
+      "startDisplayDate": "2024/04/01 00:00:00",
+      "courseCode": "k2",
+      "tagList": [
+        {
+          "tagCode": "E00",
+          "tagName": "英語"
+        }
+      ],
+      "seriesId": "SE_XX01M020012",
+      "seriesTitle": "指数・対数関数",
+      "subjectTopFlag": true
+    }
+  ]
+}

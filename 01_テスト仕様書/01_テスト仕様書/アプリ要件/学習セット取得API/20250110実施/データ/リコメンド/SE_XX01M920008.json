@@ -1,0 +1,20 @@
+{
+  "series": [
+    {
+      "wrappingContentsId": 240008,
+      "priority": 1,
+      "contentsType": "series",
+      "startDisplayDate": "2024/04/01 00:00:00",
+      "courseCode": "k3",
+      "tagList": [
+        {
+          "tagCode": "E00",
+          "tagName": "英語"
+        }
+      ],
+      "seriesId": "SE_XX01M020008",
+      "seriesTitle": "式と証明",
+      "subjectTopFlag": true
+    }
+  ]
+}

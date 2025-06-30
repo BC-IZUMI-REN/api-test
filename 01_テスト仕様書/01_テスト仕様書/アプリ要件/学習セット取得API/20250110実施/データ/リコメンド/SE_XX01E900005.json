@@ -1,0 +1,20 @@
+{
+  "series": [
+    {
+      "wrappingContentsId": 140005,
+      "priority": 1,
+      "contentsType": "series",
+      "startDisplayDate": "2024/04/01 00:00:00",
+      "courseCode": "k2",
+      "tagList": [
+        {
+          "tagCode": "E00",
+          "tagName": "英語"
+        }
+      ],
+      "seriesId": "SE_XX01E000005",
+      "seriesTitle": "順同士（不定詞・動名詞・分詞）",
+      "subjectTopFlag": true
+    }
+  ]
+}

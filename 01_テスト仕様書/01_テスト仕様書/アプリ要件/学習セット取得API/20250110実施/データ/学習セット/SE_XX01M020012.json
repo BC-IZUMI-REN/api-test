@@ -1,0 +1,138 @@
+{
+  "keyQuestions": [
+    {
+      "wrappingContentsId": 540001,
+      "priority": 3,
+      "contentsType": "key_question",
+      "startDisplayDate": "2024/04/01 00:00:00",
+      "courseCode": "k2",
+      "tagList": [
+      ],
+      "keyQuestionId": "COT03_XX01E000001",
+      "hasRecommendContents": true
+    },
+    {
+        "wrappingContentsId": 540002,
+        "priority": 2,
+        "contentsType": "key_question",
+        "startDisplayDate": "2024/04/01 00:00:00",
+        "endDisplayDate": "2025/04/01 00:00:00",
+        "courseCode": "k2",
+        "tagList": [
+          {
+            "tagCode": "E00",
+            "tagName": "英語"
+          }
+        ],
+        "keyQuestionId": "COT03_XX01E000001",
+        "keyQuestionTitle": "テスト２",
+        "keyQuestionDetail": "テスト詳細２",
+        "exerciseId": "EX03_XX01E000020",
+        "selfTalkId": "SE_XX01E000020",
+        "hasRecommendContents": true,
+        "keyQuestionThumbnailFileName": "COT03_XX01E000020_s.png",
+        "keyQuestionThumbnailFileVersion": "1.0"
+      },
+      {
+        "wrappingContentsId": 540003,
+        "priority": 1,
+        "contentsType": "key_question",
+        "startDisplayDate": "2024/04/01 00:00:00",
+        "endDisplayDate": "2025/04/01 00:00:00",
+        "courseCode": "k2",
+        "tagList": [
+          {
+            "tagCode": "E00",
+            "tagName": "英語"
+          }
+        ],
+        "keyQuestionId": "COT03_XX01E000001",
+        "keyQuestionTitle": "テスト３",
+        "keyQuestionDetail": "テスト詳細３",
+        "exerciseId": "EX03_XX01E000020",
+        "selfTalkId": "SE_XX01E000020",
+        "hasRecommendContents": true,
+        "keyQuestionThumbnailFileName": "COT03_XX01E000020_s.png",
+        "keyQuestionThumbnailFileVersion": "1.0"
+      }
+  ],
+  "books": [
+    {
+    "wrappingContentsId": 540002,
+    "priority": 2,
+    "contentsType":"book",
+    "startDisplayDate": "2024/04/01 00:00:00",
+    "endDisplayDate": "2025/04/01 00:00:00",
+    "courseCode": "k2",
+    "tagList": [
+        {
+            "tagCode": "E00",
+            "tagName": "英語"
+        }
+    ],
+    "bookId": "COT01_XX01E000008",
+    "bookMainTitle": "古漢文法確認事典",
+    "bookSubTitle": "古漢文法確認事典_01",
+    "bookMainTitleKana": "こかんぶんぽうかくにんじてん",
+    "bookSubTitleKana": "こかんぶんぽうかくにんじてん_01",
+    "author": "ベネッセタロウ",
+    "publisher": "ベネッセ出版",
+    "authorKana": "べねっせたろう",
+    "publisherKana": "べねっせしゅっぱん",
+    "bookDetail": "先輩がつまずきやすい×入試につながるポイントを中心に、あやふやな理解をクリアにして、応用問題で使いこなせる力に引き上げる1冊。標準的な学習時期は高校1年生。",
+    "pageNum": 1,
+    "bookFileName": "COT01_XX01E000008.epub",
+    "bookFileVersion": "1.0",
+    "bookFileType": "epub",
+    "bookThumbnailImgName": "COT01_XX01E000008_s.png",
+    "bookThumbnailImgVersion": "1.0"
+    }
+  ],
+  "videos": [
+    {
+    "wrappingContentsId": 540003,
+    "priority": 3,
+    "contentsType":"video",
+    "startDisplayDate": "2024/04/01 00:00:00",
+    "endDisplayDate": "2025/04/01 00:00:00",
+    "courseCode": "k2",
+    "tagList": [
+        {
+            "tagCode": "E00",
+            "tagName": "英語"
+        }
+    ],
+    "videoId": "COT02_XX01E000001",
+    "videoMainTitle": "5文型がわかる",
+    "videoSubTitle": "5文型がわかる_01",
+    "videoMainTitleKana": "ごぶんけいがわかる",
+    "videoSubTitleKana": "ごぶんけいがわかる_01",
+    "uuid": "6e7c7a6b-ae53-4372-a1b8-1a6df141afa4",
+    "uuidVersion": "1.0",
+    "videoThumbnailImgName": "COT02_XX01E000005_s.png",
+    "videoThumbnailImgVersion": "1.0",
+    "durationSec": 1,
+    "videoDetail": "英語教材に沿って動画でわかりやすく単元解説！倍速・スキップ機能つき。画面右上の「内容」ボタンから見たいところに飛べます。※教材誌面の中で重要なポイントに絞って解説をしています。"
+    }
+  ],
+  "series":[
+    {
+    "wrappingContentsId": 540004,
+    "priority": 4,
+    "contentsType":"series",
+    "startDisplayDate": "2024/04/01 00:00:00",
+    "endDisplayDate": "2025/04/01 00:00:00",
+    "courseCode": "k2",
+    "tagList": [
+        {
+            "tagCode": "E00",
+            "tagName": "英語"
+        }
+    ],
+    "seriesId": "RECO_XX010001",
+    "seriesTitle": "数学文系入試基礎",
+    "seriesDetail": "詳細：数学文系入試基礎",
+    "subjectTopFlag": true
+    }
+  ]
+}

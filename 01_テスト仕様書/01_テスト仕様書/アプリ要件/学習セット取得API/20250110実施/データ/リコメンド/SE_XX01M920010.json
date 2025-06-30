@@ -1,0 +1,21 @@
+{
+  "series": [
+    {
+      "wrappingContentsId": 240010,
+      "priority": 1,
+      "contentsType": "series",
+      "startDisplayDate": "2024/04/01 00:00:00",
+      "endDisplayDate": "2024/04/30 0:00:00",
+      "courseCode": "k2",
+      "tagList": [
+        {
+          "tagCode": "E00",
+          "tagName": "英語"
+        }
+      ],
+      "seriesId": "SE_XX01M020010",
+      "seriesTitle": "図形と方程式",
+      "subjectTopFlag": true
+    }
+  ]
+}
